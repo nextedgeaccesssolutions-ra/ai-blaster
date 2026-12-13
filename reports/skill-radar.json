@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T22:34:06.050393+00:00",
+  "generated_at": "2026-12-13T22:02:20.959537+00:00",
   "query": "filename:SKILL.md (seo OR social OR marketing OR analytics OR trends)",
   "candidate_count": 0,
   "candidates": [],
-  "request_status": 429,
+  "request_status": 422,
   "request_note": "",
   "policy": "No remote skill is cloned, executed, or merged automatically."
 }
